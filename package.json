@@ -1,0 +1,17 @@
+{
+  "name": "taixiu-sunwin",
+  "version": "1.0.0",
+  "description": "SunWin Tài Xỉu API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "fastify": "^4.21.0",
+    "@fastify/cors": "^8.2.0",
+    "ws": "^8.16.0"
+  },
+  "engines": {
+    "node": "20.x"
+  }
+}
